@@ -2913,6 +2913,17 @@
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/nha_ma_vol_5.pdf"
                 }
             ]
+        },
+        {
+            "title": "Băng Hà Tận Thế: Ta Có Một Cỗ Máy Bán Hàng Siêu Cấp" ,
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/66/66217/66217s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1tt_vol_1.pdf"
+                }
+            ]
         }
     ]
 }
