@@ -2995,6 +2995,21 @@
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/gt8_vol_15.pdf"
                 }
             ]
+        },
+        {
+            "title": "Hệ Thống Ép Ta Bung Xõa, Ta Phong Thần Trong Giới Giải Trí" ,
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/30/30929/30929s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/gt9_vol_1.pdf"
+                },
+                {
+                    "name": "Vol 2",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/gt9_vol_2.pdf"
+                }
+            ]
         }
     ]
 }
