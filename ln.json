@@ -3026,6 +3026,21 @@
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/gt9_vol_6.pdf"
                 }
             ]
+        },
+        {
+            "title": "Biển Vô Tận: Sinh Tồn Trên Bè" ,
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/10064/10064527/10064527s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/stb_vol_1.pdf"
+                },
+                {
+                    "name": "Vol 2",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/stb_vol_2.pdf"
+                }
+            ]
         }
     ]
 }
