@@ -3167,6 +3167,21 @@
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1std3_vol_4.pdf"
                 }
             ]
+        },
+        {
+            "title": "Sinh Tồn Trên Đường Ngày Tận Thế",
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/90/90283/90283s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1stx2_vol_1.pdf"
+                },
+                {
+                    "name": "Vol 2",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1stx2_vol_2.pdf"
+                }
+            ]
         }
     ]
 }
