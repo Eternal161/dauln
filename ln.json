@@ -3311,6 +3311,28 @@
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1lanhchua3_vol_1.pdf"
                 }
             ]
+        },
+        {
+            "title": "Sát Thần Vĩnh Sinh",
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/27/27535/27535s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1nguquy1_vol_1.pdf"
+                }
+            ]
+        },
+        {
+            "title": "Thần Bí Phục Tô Chi Quỷ Lang",
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/52/52118/52118s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1nguquy2_vol_1.pdf"
+                }
+            ]
         }
     ]
 }
