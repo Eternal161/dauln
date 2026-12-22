@@ -3328,6 +3328,10 @@
                 {
                     "name": "Vol 3",
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1nguquy1_vol_3.pdf"
+                },
+                {
+                    "name": "Vol 4",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1nguquy1_vol_4.pdf"
                 }
             ]
         },
@@ -3339,6 +3343,17 @@
                 {
                     "name": "Vol 1",
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1nguquy2_vol_1.pdf"
+                }
+            ]
+        },
+        {
+            "title": "Toàn Chức Pháp Sư: Ta Vốn Không Có Ý Định Ngồi Lên Ngai Vị Thứ Nguyên",
+            "thumb_url": "https://cdn.cdnshu.com/files/article/image/56/56413/56413s.jpg",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1ttpsdn1_vol_1.pdf"
                 }
             ]
         }
