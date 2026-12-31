@@ -3483,6 +3483,25 @@
                 },
                 {
                     "name": "Vol 2",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1gti1_vol_2.pdf"
+                },
+                {
+                    "name": "Vol 3",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1gti1_vol_3.pdf"
+                }
+            ]
+        },
+        {
+            "title": "Nhật Ký Giải Trí: Bắt Đầu Với Một Bài Hát Khiến Dương Mịch Khóc",
+            "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1037749945/180.webp",
+            "status": "WN",
+            "pdf_chapters": [
+                {
+                    "name": "Vol 1",
+                    "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1gti2_vol_1.pdf"
+                },
+                {
+                    "name": "Vol 2",
                     "url": "https://raw.githubusercontent.com/Eternal161/dauln5/main/1gti2_vol_2.pdf"
                 }
             ]
